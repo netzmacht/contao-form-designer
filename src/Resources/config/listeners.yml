@@ -25,6 +25,8 @@ services:
       - '@netzmacht.contao_form_designer.repository.layout'
       - '@netzmacht.contao_form_designer.layout_factory'
       - '@logger'
+    tags:
+      - { name: kernel.event_listener, event: 'Contao\CoreBundle\Event\LayoutEvent', method: onLayout }
 
   netzmacht.contao_form_designer.listener.theme_export:
     class: Netzmacht\Contao\FormDesigner\Listener\ThemeExportListener
