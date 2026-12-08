@@ -32,7 +32,7 @@
     "composer-runtime-api": "^2.0",
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
-    "doctrine/dbal": "^3.4",
+    "doctrine/dbal": "^3.10 || ^4.0",
     "mvo/contao-group-widget": "^1.4",
     "netzmacht/html": "^2.0.2 || ^3.0",
     "psr/log": "^1.0 || ^2.0 || ^3.0",
