@@ -1,6 +1,38 @@
 Changelog
 =========
 
+1.5.0 (2026-12-08)
+------------------
+
+### Added
+
+ - Register the default theme form layout for modern layouts using the `LayoutEvent` (Contao 5.7+)
+ - Support doctrine/dbal 4
+
+### Changed
+
+ - Require doctrine/dbal ^3.10 || ^4.0
+ - Use `Doctrine\DBAL\Types` for SQL type definitions in the DCA configuration
+ - Mark the edit operation of `tl_form_layout` as primary
+ - Remove unused label definitions from the DCA configuration
+
+1.4.7 (2026-03-04)
+------------------
+
+ - Require PHP ^8.3
+ - Bump requirements and update tooling
+
+1.4.6 (2024-12-04)
+------------------
+
+ - Ensure that values are not double encoded
+
+1.4.5 (2024-12-04)
+------------------
+
+ - Do not use the specialchars filter as html entities are encoded anyway
+ - Update minimum requirements
+
 1.4.4 (2024-02-13)
 -----------------
 
