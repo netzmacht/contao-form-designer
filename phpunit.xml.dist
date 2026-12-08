@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/13.5/phpunit.xsd"
+        colors="true"
+        bootstrap="vendor/autoload.php"
+        failOnDeprecation="true"
+        failOnWarning="true"
+        failOnNotice="true"
+        failOnRisky="true">
+    <source>
+        <include>
+            <directory>./src/</directory>
+        </include>
+    </source>
+    <testsuites>
+        <testsuite name="netzmacht/contao-form-designer tests">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
